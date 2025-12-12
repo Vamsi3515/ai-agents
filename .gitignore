@@ -1,0 +1,55 @@
+# Global
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python (FastAPI backend)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# FastAPI/UVicorn
+*.pid
+
+# Data & vector stores
+Mirai_FastApi/data/
+Mirai_FastApi/app/**/__pycache__/
+
+# Node/Frontend (Vite + React)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+
+# Build outputs
+build/
+dist/
+out/
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+
+# OS files
+Desktop.ini
+
+# Misc
+package-lock.json
+pnpm-lock.yaml
+yarn.lock

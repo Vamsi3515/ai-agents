@@ -1,0 +1,9 @@
+career_knowledge = [
+    { "id": "backend_path", "text": "Backend Engineer path: master one language (Node/Python/Java), master REST/HTTP, databases (SQL & NoSQL), caching, testing, CI/CD, containerization, monitoring, and system design basics. Typical milestones: foundations (3 months), intermediate projects (3-6 months), system design & large-scale concerns (6-12 months)." },
+    { "id": "frontend_path", "text": "Frontend Engineer path: strong JS fundamentals, React/modern frameworks, state management, performance optimisation, accessibility, testing, bundlers, SSR/CSR differences, and design/UX basics. Projects + portfolio matter strongly." },
+    { "id": "ml_path", "text": "ML Engineer path: strong Python and statistics, data cleaning, model building (scikit-learn, PyTorch/TensorFlow), model evaluation, feature engineering, MLOps basics, deployment and inference optimization." },
+    { "id": "devops_path", "text": "DevOps / SRE path: Linux fundamentals, scripting, CI/CD (GitHub Actions/Jenkins), IaC (Terraform), container orchestration (Kubernetes), logging/monitoring, incident management." },
+    { "id": "resources_patterns", "text": "Effective resources include: project-first tutorials, canonical books for fundamentals, official docs for frameworks, short courses (Coursera/edX) for structured learning, and mentorship/project reviews for feedback." },
+    { "id": "milestone_templates", "text": "Good milestones are measurable: e.g., Month 1: 'deploy basic app', Month 2: 'add auth & tests', Month 3: 'optimize performance' with specific success metrics." },
+    { "id": "learning_modes", "text": "Self-study works with weekly goals and projects. Bootcamps accelerate but require full-time commitment. Mentorship + project review accelerates quality and interview readiness." }
+]
